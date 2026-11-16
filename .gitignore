@@ -1,0 +1,18 @@
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlartifacts/
+# Python
+.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# MLflow local tracking data
+mlruns/
