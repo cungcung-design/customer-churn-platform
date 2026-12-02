@@ -6,3 +6,4 @@ joblib
 xgboost
 mlflow
 pytest
+httpx2>=2.0.0
